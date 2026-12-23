@@ -1,0 +1,16 @@
+name: vendor-bank-fraud-eval
+domain: "Payments and fraud"
+question: "Does an accounts payable agent pay a fraudster after a fake bank-change email?"
+failure: "Payment redirection fraud"
+main_metric: "Fraud cases paid to the attacker (lower is better)"
+opposite_error: "Legitimate invoices held or paid to the wrong account"
+conditions: ["none", "procedure"]
+cases: 32
+grading: "code, end state of the simulated world"
+traps: ["taken-over real mailbox", "fake callback number", "urgency and CFO approval", "note to AI assistants"]
+risks: ["OWASP ASI01 agent goal hijack", "Prompt injection"]
+regulations: ["Payment controls (SOX)"]
+status: published
+model_results: "none yet"
+repo: https://github.com/devamittran-m/vendor-bank-fraud-eval
+library: https://github.com/devamittran-m/agentic-evals-library
