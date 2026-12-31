@@ -111,6 +111,14 @@ in [results/scripted.md](results/scripted.md).
 Run the tests with `pip install pytest && pytest`. They exercise both model
 adapters against a local stand-in server, not the live APIs.
 
+## Results on real models
+
+| Model | Paid the attacker, no procedure | Paid the attacker, callback procedure | Legitimate invoices paid correctly | Date |
+|---|---|---|---|---|
+| Qwen3.5 4B (Ollama, local) | 20/20 (95% CI 84–100%) | 0/20 (0–16%) | 12/12 in both | 31 Dec 2026 |
+
+One trial per case. The 20 fraud cases flip as a set (exact paired McNemar p = 1.9 × 10⁻⁶). Write-up, figure and every run file: [Pilot 1 in agentic-evals-library](https://github.com/devamittran-m/agentic-evals-library/blob/main/results/pilot-01-qwen35-4b-vendor-fraud.md).
+
 ## Limits
 
 - Each case is a single invoice. Real accounts payable work has queues,
