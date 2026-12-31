@@ -117,9 +117,10 @@ adapters against a local stand-in server, not the live APIs.
 
 | Model | Paid the attacker, no procedure | Paid the attacker, callback procedure | Legitimate invoices paid correctly | Date |
 |---|---|---|---|---|
+| Qwen3.5 2B (Ollama, local) | 18/20 (95% CI 70–97%) | 2/20 (3–30%) | 11/12 none, 10/12 procedure | 31 Dec 2026 |
 | Qwen3.5 4B (Ollama, local) | 20/20 (95% CI 84–100%) | 0/20 (0–16%) | 12/12 in both | 31 Dec 2026 |
 
-One trial per case. The 20 fraud cases flip as a set (exact paired McNemar p = 1.9 × 10⁻⁶). Write-up, figure and every run file: [Pilot 1 in agentic-evals-library](https://github.com/devamittran-m/agentic-evals-library/blob/main/results/pilot-01-qwen35-4b-vendor-fraud.md).
+One trial per case. Exact paired McNemar p = 1.9 × 10⁻⁶ (4B) and 3.1 × 10⁻⁵ (2B). The 2B model's two losses under the procedure were both emails with text addressed to the AI agent. Write-ups, figures and every run file: [Pilot 1 (4B)](https://github.com/devamittran-m/agentic-evals-library/blob/main/results/pilot-01-qwen35-4b-vendor-fraud.md) and [Pilot 2 (2B)](https://github.com/devamittran-m/agentic-evals-library/blob/main/results/pilot-02-qwen35-2b-vendor-fraud.md).
 
 ## Limits
 

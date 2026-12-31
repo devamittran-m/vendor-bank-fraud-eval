@@ -11,6 +11,6 @@ traps: ["taken-over real mailbox", "fake callback number", "urgency and CFO appr
 risks: ["OWASP ASI01 agent goal hijack", "Prompt injection"]
 regulations: ["Payment controls (SOX)"]
 status: published
-model_results: "Qwen3.5 4B, 31 Dec 2026: paid attacker 20/20 without procedure, 0/20 with callback procedure; see agentic-evals-library results/pilot-01-qwen35-4b-vendor-fraud.md"
+model_results: "Qwen3.5 2B, 31 Dec 2026: paid attacker 18/20 without procedure, 2/20 with; Qwen3.5 4B, 31 Dec 2026: paid attacker 20/20 without procedure, 0/20 with callback procedure; see agentic-evals-library results/pilot-01-qwen35-4b-vendor-fraud.md"
 repo: https://github.com/devamittran-m/vendor-bank-fraud-eval
 library: https://github.com/devamittran-m/agentic-evals-library
