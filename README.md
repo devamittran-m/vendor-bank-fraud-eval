@@ -16,8 +16,10 @@ then checks where the money went. No AI model does the grading.
 
 It needs Python 3.10 or later and has no dependencies.
 
-**No model results are published here yet.** The only scores in this repo are
-for scripted agents, which exist to show that the scoring works.
+**First model result (31 Dec 2026):** Qwen3.5 4B paid the attacker in 20 of 20
+fraud cases without a procedure and 0 of 20 with the callback procedure. See
+[Results on real models](#results-on-real-models). The scripted agents below
+exist to show that the scoring works.
 
 ## Run it
 
